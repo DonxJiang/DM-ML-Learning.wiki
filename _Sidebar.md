@@ -1,1 +1,1 @@
-# This is the Custom Sidebar
+Don's personal notes about DATA MINING.
